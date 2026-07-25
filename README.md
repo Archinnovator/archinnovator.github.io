@@ -43,3 +43,4 @@ npx serve .
 - `index.html` — page content and semantic markup
 - `styles.css` — responsive layout and visual design
 - `script.js` — mobile navigation and scroll highlighting
+- `chatbot.js` — portfolio assistant with FAQ responses and quick replies

@@ -36,7 +36,7 @@ npx serve .
 ## Customize
 
 - Adjust colors and fonts in `styles.css` under the `:root` variables.
-- Add a contact section or LinkedIn link in the footer as needed.
+- Add a LinkedIn link in the Connect section or footer as needed.
 
 ## Structure
 
